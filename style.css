@@ -1,0 +1,32 @@
+/* Custom Fonts */
+body {
+    font-family: 'Roboto', 'Noto Sans Bengali', sans-serif;
+}
+
+/* Hide scrollbar for the horizontal category navigation */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+}
+
+/* Category Button Base Styles */
+.cat-btn {
+    background-color: #f3f4f6; /* light gray */
+    color: #374151;
+    border: 1px solid #d1d5db;
+    padding: 6px 16px;
+    border-radius: 9999px; /* fully rounded pill shape */
+    font-weight: 600;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+}
+
+/* Category Button Active Style */
+.active-cat {
+    background-color: #2874f0; /* flipkart blue */
+    color: white;
+    border-color: #2874f0;
+}
